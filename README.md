@@ -174,7 +174,7 @@ Watch the physical FPGA implementation, compression process and interactive deco
 
 The report covers the system architecture, dictionary representation, FSM design, hardware implementation and experimental results.
 
-[View Project Report](docs/Project_Report.pdf)
+[View Project Report](docs/LZW_Compression_Report.pdf)
 
 ## Limitations
 
